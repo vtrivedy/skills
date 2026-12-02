@@ -1,1 +1,1 @@
-skills I find helpful for guiding agents on tasks I do every day
+skills I find helpful for guiding agents to do better work
