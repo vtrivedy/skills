@@ -1,1 +1,1 @@
-skills to help agents to do better work
+skills to help agents do better work
