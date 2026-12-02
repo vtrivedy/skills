@@ -13,4 +13,4 @@ Skills to help agents do better work.
 npx skills add vtrivedy/skills -g
 ```
 
-Pass `--skill <name>` to install a single skill, or omit `-g` to install in the current project.
+Pass `--skill <name>` to install a single skill
