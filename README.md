@@ -1,1 +1,1 @@
-skills I find helpful for guiding agents to do better work
+skills to help agents to do better work
